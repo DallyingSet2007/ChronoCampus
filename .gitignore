@@ -1,0 +1,13 @@
+# Xcode & macOS
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+build/
+Payload/
+*.ipa
+.DS_Store
+
+# Backup & local temp
+*.swp
+*~
