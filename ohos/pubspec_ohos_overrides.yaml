@@ -1,0 +1,16 @@
+# HarmonyOS NEXT（纯血鸿蒙 OpenHarmony）编译时追加到 pubspec.yaml 末尾的插件适配覆盖表
+# 本项目 95% 核心能力（加密、教务直连、学习通DDL、PDF/Word/Excel解析、大模型流式对话）均为 100% 纯 Dart，天然支持鸿蒙；
+# 仅以下 3 个系统目录/文件选择/分享插件在鸿蒙打包时指向 OpenHarmony-TPC 官方适配仓库即可：
+
+dependency_overrides:
+  path_provider:
+    git:
+      url: https://gitcode.com/openharmony-tpc/flutter_packages.git
+      path: packages/path_provider/path_provider
+  file_picker:
+    git:
+      url: https://gitcode.com/openharmony-tpc/fluttertpc_file_picker.git
+  share_plus:
+    git:
+      url: https://gitcode.com/openharmony-tpc/flutter_plus_plugins.git
+      path: packages/share_plus/share_plus

@@ -1,0 +1,54 @@
+name: chrono_campus
+description: "知时课表 (ChronoCampus) - 支持安财教务直连、学习通DDL可选同步、国产大模型排程与一键读懂垃圾话通知的跨平台日程工具 (Android / iOS / HarmonyOS)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # 状态管理与基础工具 (100% Pure Dart - 全平台含鸿蒙零阻碍)
+  provider: ^6.1.2
+  intl: any
+  uuid: ^4.5.1
+  collection: ^1.18.0
+
+  # 网络、加密 (安财 WebVPN RSA + UAAP 3DES + 学习通 AES-128-CBC + 本地密钥保险箱) & 编码 (100% Pure Dart)
+  http: ^1.2.2
+  pointycastle: ^3.9.1
+  fast_gbk: ^1.0.0
+
+  # 离线办公文档提取 (.pdf / .docx / .xlsx) 与 Markdown 渲染 (100% Pure Dart)
+  archive: ^3.6.1
+  xml: ^6.5.0
+  syncfusion_flutter_pdf: ^26.2.14
+  flutter_markdown: ^0.7.3+1
+
+  # 跨端文件系统、文件选择、分享与本地通知 (Android / iOS / HarmonyOS TPC 均已适配)
+  path_provider: ^2.1.4
+  file_picker: ^8.1.2
+  share_plus: ^10.0.2
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/app_icon.png

@@ -1,13 +1,38 @@
-# Xcode & macOS
-*.xcodeproj
-*.xcworkspace
-xcuserdata/
-DerivedData/
-build/
-Payload/
-*.ipa
-.DS_Store
-
-# Backup & local temp
+# Miscellaneous
+*.class
+*.log
+*.pyc
 *.swp
-*~
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ / VS Code
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+*.apk
+*.ipa
+*.hap
+*.app
+Payload/
+
+# HarmonyOS NEXT (ohos) build caches
+ohos/.hvigor/
+ohos/oh_modules/
+ohos/entry/build/
+ohos/build/
